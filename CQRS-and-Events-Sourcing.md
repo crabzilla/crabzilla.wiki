@@ -12,7 +12,7 @@ Since Crabzilla was not built to solve any specific business problem, let's chec
 
 1. [Problem: Confusing Event Sourcing and Command Sourcing](https://ookami86.github.io/event-sourcing-in-practice/#making-eventsourcing-work/02-confusing-event-sourcing-with-command-sourcing.md)
 
-Crabzilla is an Event Sourcing framework.
+Crabzilla is based on Event Sourcing.
 
 2. [Problem: Side-effects](https://ookami86.github.io/event-sourcing-in-practice/#slide-38)
 
