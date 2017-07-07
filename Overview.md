@@ -1,6 +1,6 @@
-## Vertx
+## Components 
 
-Here are some of the provided components:  
+Here are some of the components being developed in Crabzilla:  
 
 1. A REST verticle to receive commands 
 
