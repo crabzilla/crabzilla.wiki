@@ -1,5 +1,5 @@
 
-## Crash CQRS / Events Sourcing course
+## CQRS / Events Sourcing crash course
 
 1. To know more about CQRS, please read [this](https://gist.github.com/kellabyte/1964094) 
 2. To know more about Event Sourcing, please read [Event Sourcing in practice](https://ookami86.github.io/event-sourcing-in-practice/#title.md)
