@@ -24,7 +24,7 @@ Crabzilla has an example where a query model (or read model) is populated by an 
 
 4. [Problem: Evolving events](https://ookami86.github.io/event-sourcing-in-practice/#slide-51)
 
-Crabzilla approach is based on the third solution of the slide: Snapshotting. More specifically, before going into the database to scan for new events, Crabzilla will load the current [Snapshot](https://github.com/crabzilla/crabzilla/blob/master/crabzilla-core/src/main/java/crabzilla/model/Snapshot.java) from a [Caffeine](https://github.com/ben-manes/caffeine) LoadingCache. And Caffeine lets you to [plug the sync/async functions](https://github.com/ben-manes/caffeine/wiki/Population) to retrieve / compute the Snapshot instance. Worths to mention there is also a [full book](https://leanpub.com/esversioning) about Event Versioning.
+Crabzilla approach is based on the third solution of the slide: Snapshotting. More specifically, before going into the database to scan for new events, Crabzilla will load the current [Snapshot](https://github.com/crabzilla/crabzilla/blob/master/crabzilla-core/src/main/java/crabzilla/model/Snapshot.java) from a [Caffeine](https://github.com/ben-manes/caffeine) LoadingCache. And Caffeine lets you to [plug the sync/async functions](https://github.com/ben-manes/caffeine/wiki/Population) to retrieve / compute the Snapshot instance. A reference about this subject is [Versioning in an Event Sourced System book](https://leanpub.com/esversioning).
 
 5. [Problem: Concurrent writes](https://ookami86.github.io/event-sourcing-in-practice/#making-eventsourcing-work/18-concurrent-modifictations.md)
 
